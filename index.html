@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2b2119">
+<meta name="description" content="ZEC CAFÉ restaurant in Botswana. Browse our menu and place your food order online.">
+<title>ZEC CAFÉ | A Taste of Home</title>
+<style>
+:root{--ink:#2b2119;--brown:#4a3022;--clay:#a95735;--gold:#d6a85f;--cream:#f7f0e5;--sand:#e9dcc8;--muted:#77695b;--white:#fffdf9;--green:#536747}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}button,input,select,textarea{font:inherit}.topbar{background:var(--ink);color:#f8ead6;text-align:center;padding:9px 15px;font:12px Arial,sans-serif;letter-spacing:.12em}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px max(5vw,20px);background:var(--white);position:sticky;top:0;z-index:10;border-bottom:1px solid #e7dac8}.brand{font-weight:bold;letter-spacing:.13em;font-size:23px}.brand span{display:block;font:10px Arial,sans-serif;color:var(--clay);letter-spacing:.24em;margin-top:3px}.navlinks{display:flex;gap:22px;align-items:center}.nav a{color:var(--ink);text-decoration:none;font:13px Arial,sans-serif}.nav a:hover{color:var(--clay)}.cart-btn,.primary{border:0;background:var(--clay);color:white;padding:12px 17px;border-radius:3px;cursor:pointer;font: bold 13px Arial,sans-serif}.cart-btn b{background:#fff;color:var(--clay);border-radius:20px;padding:2px 7px;margin-left:5px}.hero{min-height:480px;display:grid;grid-template-columns:1.1fr .9fr;background:var(--brown);color:#fff5e7;position:relative;overflow:hidden}.hero-copy{padding:76px max(7vw,25px);align-self:center;position:relative;z-index:1}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}h1{font-size:clamp(48px,7vw,82px);line-height:.98;margin:18px 0}.hero p{font-size:18px;line-height:1.7;color:#e8d8c4;max-width:470px}.hero-art{min-height:360px;background:linear-gradient(90deg,var(--brown),transparent 30%),url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85') center/cover;position:relative}.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 55%,#251a12aa)}.pattern{height:9px;background:repeating-linear-gradient(135deg,var(--gold) 0 8px,transparent 8px 16px),repeating-linear-gradient(45deg,var(--clay) 0 8px,transparent 8px 16px);background-blend-mode:screen}.section{padding:70px max(5vw,20px);max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head .eyebrow{color:var(--clay)}h2{font-size:clamp(32px,4vw,48px);margin:10px 0}.section-head p{color:var(--muted);font:15px Arial,sans-serif}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.food-card{background:var(--white);border:1px solid #e9ddcd;padding:22px;display:flex;flex-direction:column;min-height:190px}.food-icon{font-size:28px;margin-bottom:15px}.food-card h3{font-size:22px;margin:0 0 8px}.food-card p{font:13px/1.5 Arial,sans-serif;color:var(--muted);margin:0 0 18px;flex:1}.food-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-weight:bold;font-size:20px;color:var(--clay)}.add{border:1px solid var(--clay);background:transparent;color:var(--clay);padding:9px 13px;cursor:pointer;border-radius:2px;font: bold 12px Arial,sans-serif}.add:hover{background:var(--clay);color:white}.story{background:#e9dcc8}.story-inner{max-width:1050px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:65px 25px}.story-mark{background:var(--green);color:#fff5e7;padding:45px;text-align:center;min-height:230px;display:grid;place-content:center}.story-mark strong{font-size:43px;letter-spacing:.1em}.story-mark small{font:11px Arial,sans-serif;letter-spacing:.2em;margin-top:12px}.story-copy p{font:15px/1.8 Arial,sans-serif;color:#625447}.order-note{background:var(--ink);color:#f8ead6;text-align:center;padding:55px 20px}.order-note h2{color:var(--gold)}.order-note p{font:14px Arial,sans-serif;color:#e2d2bd}.footer{background:#1f1711;color:#d9c8b2;padding:30px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:12px Arial,sans-serif}.footer strong{font: bold 18px Georgia,serif;letter-spacing:.13em}.overlay{display:none;position:fixed;inset:0;background:#140e0bd9;z-index:20;justify-content:flex-end}.overlay.open{display:flex}.drawer{width:min(100%,480px);height:100%;overflow:auto;background:var(--cream);padding:25px}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--sand);padding-bottom:15px}.drawer-head h2{font-size:28px;margin:0}.close{border:0;background:none;font-size:28px;cursor:pointer}.cart-items{padding:15px 0}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--sand);font:14px Arial,sans-serif}.cart-line small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--sand);background:white;width:27px;height:27px;cursor:pointer}.total{display:flex;justify-content:space-between;font-weight:bold;font-size:21px;padding:17px 0;border-top:2px solid var(--ink)}.form label{display:block;font:12px Arial,sans-serif;font-weight:bold;margin:13px 0 6px}.form input,.form select,.form textarea{width:100%;padding:12px;border:1px solid #d9c9b6;background:#fffdf9;border-radius:2px;font:14px Arial,sans-serif}.form textarea{min-height:70px;resize:vertical}.form .primary{width:100%;margin-top:17px;padding:15px}.empty{text-align:center;color:var(--muted);padding:35px 0;font:14px Arial,sans-serif}.hint{font:11px/1.5 Arial,sans-serif;color:var(--muted);margin-top:12px}.notice{display:none;background:#f1e3c9;border-left:3px solid var(--clay);padding:12px;font:12px/1.5 Arial,sans-serif;margin-top:12px}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:55px 25px 35px}.hero-art{min-height:230px;background-position:center 45%}.menu-grid{grid-template-columns:1fr 1fr}.story-inner{grid-template-columns:1fr;gap:25px}.section{padding-top:55px;padding-bottom:55px}}
+@media(max-width:440px){.menu-grid{grid-template-columns:1fr}.food-card{min-height:165px}.brand{font-size:20px}.cart-btn{padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="topbar">BOTSWANA • GOOD FOOD, WARM WELCOME</div>
+<header class="nav">
+  <div class="brand">ZEC CAFÉ<span>A TASTE OF HOME</span></div>
+  <nav class="navlinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+  <button class="cart-btn" onclick="openCart()">Your order <b id="cartCount">0</b></button>
+</header>
+<div class="pattern"></div>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">Welcome to ZEC CAFÉ</div>
+    <h1>A taste<br>of home.</h1>
+    <p>Good food, generous portions and the familiar flavours that bring people together. Explore our menu and order your favourites.</p>
+    <a class="primary" href="#menu" style="display:inline-block;text-decoration:none;margin-top:12px">EXPLORE THE MENU</a>
+  </div>
+  <div class="hero-art" role="img" aria-label="Food served at a restaurant"></div>
+</section>
+<section class="section" id="menu">
+  <div class="section-head"><div class="eyebrow">Made with care</div><h2>Our Menu</h2><p>Choose your favourites and add them to your order.</p></div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+<section class="story" id="story"><div class="story-inner">
+  <div class="story-mark"><strong>ZEC CAFÉ</strong><small>GOOD FOOD • GOOD COMPANY</small></div>
+  <div class="story-copy"><div class="eyebrow">A warm welcome</div><h2>Food brings us together.</h2><p>At ZEC CAFÉ, we believe a good meal should feel welcoming, satisfying and worth sharing. Whether you're stopping by for a quick bite or ordering for later, we're glad you're here.</p></div>
+</div></section>
+<section class="order-note" id="contact"><div class="eyebrow">Your next meal is waiting</div><h2>Visit or contact ZEC CAFÉ</h2><p>Browse the menu, build your basket and get in touch with our team.</p><p><strong>Location:</strong> Mahalapye, near Lagoon Bar</p><p><strong>Contact:</strong> <a href="tel:71865371" style="color:var(--gold)">71865371</a> / <a href="tel:76125041" style="color:var(--gold)">76125041</a></p><p><strong>Management:</strong> Kolobe &amp; Maribe</p><a class="primary" href="#menu" style="display:inline-block;text-decoration:none;background:var(--gold);color:var(--ink)">START YOUR ORDER</a></section>
+</main>
+<footer class="footer"><strong>ZEC CAFÉ</strong><span>Mahalapye, near Lagoon Bar</span><span>71865371 / 76125041</span><span>Managed by Kolobe &amp; Maribe</span><span>Menu prices shown in Botswana Pula (BWP)</span><span>© <span id="year"></span> ZEC CAFÉ</span></footer>
+
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+  <aside class="drawer">
+    <div class="drawer-head"><h2>Your order</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="total"><span>Total</span><span id="cartTotal">P0.00</span></div>
+    <form class="form" id="checkoutForm">
+      <h3>Order details</h3>
+      <label for="customerName">Your name</label><input id="customerName" required placeholder="Enter your name">
+      <label for="customerPhone">Phone number</label><input id="customerPhone" type="tel" required placeholder="e.g. 7X XXX XXX">
+      <label for="fulfilment">How would you like your order?</label><select id="fulfilment"><option value="Collection">Collection</option><option value="Delivery">Delivery (confirm availability)</option></select>
+      <label for="address">Delivery address / collection notes</label><textarea id="address" placeholder="Add your location or any special instructions"></textarea>
+      <button class="primary" type="submit">SEND ORDER</button>
+      <div class="notice" id="notice"></div>
+      <p class="hint">Your order will be sent to ZEC CAFÉ on WhatsApp at 76125041. Review the order in WhatsApp and press Send to submit it.</p>
+    </form>
+  </aside>
+</div>
+<script>
+const CONFIG = {
+  // Replace with the restaurant's WhatsApp number in international format, digits only.
+  // Botswana example format: 267XXXXXXXX (do not include + or spaces).
+  whatsappNumber: "26776125041"
+};
+const menu = [
+ {id:"pap",name:"Pap & cow head meat",description:"A hearty local favourite.",price:30,icon:"🍲"},
+ {id:"chips",name:"Fried chips",description:"Golden, crisp and satisfying.",price:10,icon:"🍟"},
+ {id:"fatcakes",name:"Fat cakes",description:"Soft, freshly made treats.",price:2,icon:"🥯"},
+ {id:"russian",name:"Russian",description:"A tasty, filling classic.",price:15,icon:"🌭"},
+ {id:"russianchips",name:"Russian & chips",description:"A satisfying combo.",price:25,icon:"🍽️"}
+];
+let cart = {};
+const money = n => "P" + n.toFixed(2);
+function renderMenu(){
+ document.getElementById("menuGrid").innerHTML = menu.map(item=>`<article class="food-card"><div class="food-icon">${item.icon}</div><h3>${item.name}</h3><p>${item.description}</p><div class="food-bottom"><span class="price">${money(item.price)}</span><button class="add" onclick="addItem('${item.id}')">ADD +</button></div></article>`).join("");
+}
+function addItem(id){cart[id]=(cart[id]||0)+1;renderCart();openCart()}
+function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];renderCart()}
+function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function total(){return menu.reduce((s,i)=>s+i.price*(cart[i.id]||0),0)}
+function renderCart(){
+ const lines=menu.filter(i=>cart[i.id]).map(i=>`<div class="cart-line"><div><strong>${i.name}</strong><small>${money(i.price)} each</small></div><div class="qty"><button type="button" onclick="changeQty('${i.id}',-1)">−</button><b>${cart[i.id]}</b><button type="button" onclick="changeQty('${i.id}',1)">+</button></div></div>`).join("");
+ document.getElementById("cartItems").innerHTML=lines||'<div class="empty">Your basket is empty.<br>Add something delicious from the menu.</div>';
+ document.getElementById("cartCount").textContent=count();
+ document.getElementById("cartTotal").textContent=money(total());
+}
+function openCart(){document.getElementById("cartOverlay").classList.add("open")}
+function closeCart(){document.getElementById("cartOverlay").classList.remove("open")}
+document.getElementById("checkoutForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const notice=document.getElementById("notice");
+ if(!count()){notice.style.display="block";notice.textContent="Your basket is empty. Please add items first.";return}
+ if(!CONFIG.whatsappNumber){notice.style.display="block";notice.textContent="The restaurant WhatsApp number is not configured correctly. Please contact ZEC CAFÉ directly.";return}
+ const name=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const fulfilment=document.getElementById("fulfilment").value;
+ const address=document.getElementById("address").value.trim();
+ const rows=menu.filter(i=>cart[i.id]).map(i=>`${cart[i.id]} x ${i.name} — ${money(i.price*cart[i.id])}`).join("\n");
+ const msg=`NEW ZEC CAFÉ ORDER\nName: ${name}\nCustomer phone: ${phone}\nOrder type: ${fulfilment}\nLocation/notes: ${address||"Not provided"}\n\n${rows}\n\nTOTAL: ${money(total())}`;
+ window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`,"_blank");
+ notice.style.display="block";notice.textContent="Your order message has been prepared. Please press Send in WhatsApp to submit it to ZEC CAFÉ.";
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+renderMenu();renderCart();
+</script>
+</body>
+</html>
